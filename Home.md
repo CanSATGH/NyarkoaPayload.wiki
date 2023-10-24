@@ -1,22 +1,3 @@
-# Nyarkoa CanSAT Shells
-
-The Nyarkoa CanSAT Shell is a project by CanSAT Ghana, designed by Eric Obeng (Profesir) from Erictronics Systems, in collaboration with Solomon Apekey of Xavier Space Solutions. This project marks CanSAT Ghana's commitment to advancing space science education in Ghana.
-
-The CanSAT shell simplifies the process for users to focus on creating remarkable payloads for their missions. The shells come pre-integrated with `MPU6050`, `MPL3112A`, `RTC`, and `GPS` sensors. This means that the shells can be used to perform basic missions without requiring an external payload. They are optimized for balloon launches and include a balloon ejection mechanism that can be triggered remotely or programmatically. Additionally, the shell features a built-in buzzer that serves as a beacon.
-
-Communication is facilitated via `LoRa` at a frequency of `433MHz`, which is an open frequency in Ghana and many other countries. You can modify the frequency if necessary. The CanSAT also supports communication over `WiFi`. It is equipped with an integrated `microSD` card for local data logging.
-
-The shell includes a `battery manager and power supply unit` to ensure that the CanSAT can operate for an extended period during a mission after being charged.
-
-The CanSAT shell consists of four independent units:
-
-1. The `Communication and Control Unit`
-2. The `Payload Controller and Shield`
-3. The `Battery Manager and Power Supply Unit`
-4. The `GPS and Ejector Unit`
-
-Operators can configure, control, and monitor the CanSAT from the ground station using our mission application.
-
 # NyarkoaPayload Library
 
 The NyarkoaPayload Library provides an interface for interacting with the Nyarkoa CanSAT module by sending commands to the Communication and Control Module. This library streamlines user interaction, allowing users to focus on the payload and mission. All integrated sensors and systems are accessible through simple function calls.
